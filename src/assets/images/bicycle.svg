@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#f5f5f5"/>
+  <circle cx="80" cy="120" r="30" fill="none" stroke="#333" stroke-width="3"/>
+  <circle cx="220" cy="120" r="30" fill="none" stroke="#333" stroke-width="3"/>
+  <path d="M80,120 L130,80 L220,120" stroke="#333" stroke-width="3" fill="none"/>
+  <path d="M130,80 L150,120" stroke="#333" stroke-width="3" fill="none"/>
+  <path d="M150,120 L180,60" stroke="#333" stroke-width="3" fill="none"/>
+  <path d="M180,60 L190,60" stroke="#333" stroke-width="3" fill="none"/>
+  <text x="150" y="170" font-family="Arial" font-size="16" text-anchor="middle" fill="#333">Bicycle Generator</text>
+</svg>
